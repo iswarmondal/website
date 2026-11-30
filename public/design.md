@@ -275,7 +275,7 @@ Respect **reduced motion**. Prefer 2–3 intentional motions max per experience 
 - Site / product: **iswar.me** (lowercase)  
 - Person: **Iswar C. Mondal** / **Iswar**  
 - Tagline territory: technical writing that ranks — SEO, AI search, shipping durable software  
-- Contact: `developeriswar@gmail.com` · [@developeriswar](https://twitter.com/developeriswar) · [GitHub](https://github.com/iswarmondal) · `/rss.xml`  
+- Contact: `hi@iswar.me` · [@developeriswar](https://twitter.com/developeriswar) · [GitHub](https://github.com/iswarmondal) · `/rss.xml`  
 
 ---
 

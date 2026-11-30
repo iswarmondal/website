@@ -1,6 +1,6 @@
 # iswar.me — robots.txt
 # Content is open for search indexing and AI chatbot citation.
-# Contact: developeriswar@gmail.com
+# Contact: hi@iswar.me
 
 User-agent: *
 Allow: /
