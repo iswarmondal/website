@@ -1,11 +1,11 @@
-# iswar.me — Brand & Design System
+# onemb.co — Brand & Design System
 
-> **Fetch URL (raw markdown):** https://iswar.me/design.md  
+> **Fetch URL (raw markdown):** https://onemb.co/design.md  
 > Share that URL instead of attaching a file — same idea as documentation `llms.txt` feeds.
 >
-> **Purpose:** Context for any AI agent, designer, or developer building branded work for **iswar.me** — presentations, social posts, subdomain apps, POCs, slide decks, PDFs, email headers, and marketing surfaces.
+> **Purpose:** Context for any AI agent, designer, or developer building branded work for **onemb.co** — presentations, social posts, subdomain apps, POCs, slide decks, PDFs, email headers, and marketing surfaces.
 >
-> **Goal:** Every surface should feel like it belongs to the same calm, professional monochrome brand as [iswar.me](https://iswar.me).
+> **Goal:** Every surface should feel like it belongs to the same calm, professional monochrome brand as [onemb.co](https://onemb.co).
 >
 > **Maintenance:** This file is the networked source of truth. Repo path: `public/design.md`. Agents that change this website’s UI must update this document in the same change set (see `.cursor/rules/design-system-sync.mdc`).
 
@@ -28,7 +28,7 @@ If a design looks loud, colorful, glassy, neon, or “startup purple,” it is o
 | **Print heritage** | Layout and type borrow from newspapers and fine books — columns, italics, drop caps, small caps, thin rules. |
 | **Professional, not cold** | Warm-neutral paper tones, not sterile pure white or stark high-tech black. |
 | **Restraint over decoration** | No hard drop shadows, no thick borders, no badges, no pill clusters, no glow. |
-| **Brand as hero** | On branded covers / first slides / heroes, **iswar.me** (or Iswar) must be the dominant name signal — not a tiny logo in the corner alone. |
+| **Brand as hero** | On branded covers / first slides / heroes, **onemb.co** (or Iswar) must be the dominant name signal — not a tiny logo in the corner alone. |
 
 ### Emotional target
 
@@ -188,7 +188,7 @@ Only use bordered containers when they hold a real interactive control or groupe
 
 First viewport or title slide should usually contain only:
 
-1. Brand name (**iswar.me** / Iswar)  
+1. Brand name (**onemb.co** / Iswar)  
 2. One headline  
 3. One short supporting sentence  
 4. One CTA group (optional)  
@@ -240,7 +240,7 @@ Respect **reduced motion**. Prefer 2–3 intentional motions max per experience 
 
 **Brand strings**
 
-- Site / product: **iswar.me** (lowercase)  
+- Site / product: **onemb.co** (lowercase)  
 - Person: **Iswar C. Mondal** / **Iswar**  
 - Tagline territory: technical writing, project case studies, shipping durable web software  
 
@@ -248,9 +248,9 @@ Respect **reduced motion**. Prefer 2–3 intentional motions max per experience 
 
 ## 9. Logo / wordmark
 
-- Primary mark: the wordmark **`iswar.me`** in brand type (Libre Baskerville Bold, or matching web Syne ExtraBold only when mirroring the live site chrome)  
+- Primary mark: the wordmark **`onemb.co`** in brand type (Libre Baskerville Bold, or matching web Syne ExtraBold only when mirroring the live site chrome)  
 - Colour: Ink on Paper (or Paper on Ink for inverted footers / end cards)  
-- Clear space: at least the height of the wordmark’s “i” on all sides  
+- Clear space: at least the height of the wordmark’s “o” on all sides  
 - Do not add icons, diamonds, gradients, or outlines unless reproducing an existing site element intentionally  
 
 ---
@@ -299,17 +299,17 @@ img {
 - Body: Libre Baskerville Regular, Ink soft  
 - Decorate with one thin horizontal rule — not shapes stacks  
 - Max ~1 photo per slide; 50% grayscale  
-- End slide: large **iswar.me** wordmark + muted URL / handle  
+- End slide: large **onemb.co** wordmark + muted URL / handle  
 
 ### Social posts (LinkedIn, X, OG images)
 
 - Paper canvas, large italic or bold Baskerville headline  
 - Small kicker above, short deck below  
 - Leave ≥20% empty margin  
-- Include **iswar.me** as readable wordmark (not only a favicon)  
+- Include **onemb.co** as readable wordmark (not only a favicon)  
 - Safe zones: keep type away from platform UI chrome  
 
-### Subdomain apps / POCs (`*.iswar.me`)
+### Subdomain apps / POCs (`*.onemb.co`)
 
 - Import this palette + Libre Baskerville  
 - Light paper theme by default  
@@ -320,7 +320,7 @@ img {
 
 - Newspaper-inspired: masthead + optional two-column body  
 - Drop cap optional on opening paragraph  
-- Footer: thin line + © year + iswar.me  
+- Footer: thin line + © year + onemb.co  
 
 ---
 
@@ -343,8 +343,8 @@ Before shipping any branded artifact, confirm:
 
 | Asset | Location |
 |-------|----------|
-| Live site | https://iswar.me |
-| **This brand doc (raw)** | **https://iswar.me/design.md** |
+| Live site | https://onemb.co |
+| **This brand doc (raw)** | **https://onemb.co/design.md** |
 | Repo file | `public/design.md` |
 | Global tokens | `src/styles/global.css` |
 | Blog / newspaper layout | `src/layouts/BlogPost.astro` |
@@ -357,8 +357,8 @@ When the website and this file disagree on **branded** work, prefer **this file*
 
 ## 14. Keeping this document current
 
-Any UI / brand change on iswar.me that affects colours, type, layout language, imagery, motion, or CTAs must update `public/design.md` in the same PR. Do not let the live site and https://iswar.me/design.md drift.
+Any UI / brand change on onemb.co that affects colours, type, layout language, imagery, motion, or CTAs must update `public/design.md` in the same PR. Do not let the live site and https://onemb.co/design.md drift.
 
 ---
 
-*Last aligned with the monochrome negative-space redesign of iswar.me.*
+*Last aligned with the monochrome negative-space redesign of onemb.co.*

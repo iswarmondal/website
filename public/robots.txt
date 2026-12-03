@@ -1,6 +1,6 @@
-# iswar.me — robots.txt
+# onemb.co — robots.txt
 # Content is open for search indexing and AI chatbot citation.
-# Contact: hi@iswar.me
+# Contact: hi@onemb.co
 
 User-agent: *
 Allow: /
@@ -45,4 +45,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://iswar.me/sitemap-index.xml
+Sitemap: https://onemb.co/sitemap-index.xml

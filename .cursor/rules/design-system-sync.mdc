@@ -6,7 +6,7 @@ alwaysApply: true
 
 Canonical brand guide lives at **`public/design.md`**.
 
-It is served as **raw markdown** at **`https://iswar.me/design.md`** (and locally at `/design.md`). Other agents, designers, and subdomain apps fetch this URL as brand context (like `llms.txt`).
+It is served as **raw markdown** at **`https://onemb.co/design.md`** (and locally at `/design.md`). Other agents, designers, and subdomain apps fetch this URL as brand context (like `llms.txt`).
 
 ## When you MUST update `public/design.md`
 
@@ -18,7 +18,7 @@ If you change any of the following on this website, update `public/design.md` in
 - Imagery rules (e.g. grayscale amount)
 - Motion / interaction patterns that are part of the brand feel
 - Logo / wordmark treatment
-- Anything that would make PPT, social, or `*.iswar.me` apps look wrong if they followed the old guide
+- Anything that would make PPT, social, or `*.onemb.co` apps look wrong if they followed the old guide
 
 ## How to update
 

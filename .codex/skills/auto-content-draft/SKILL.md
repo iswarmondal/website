@@ -1,6 +1,6 @@
 ---
 name: auto-content-draft
-description: Draft an iswar.me blog post from the Supabase content_ideas queue - peek/claim via Supabase MCP, write in Iswar's voice, drop MDX under src/content/blog, run the mandatory SEO gate (Google + AI/GEO), validate with npm run build, open a draft PR, and update queue status. Use when the user asks to draft from content ideas, Auto Content queue, claim a topic, or run auto-content-draft.
+description: Draft an onemb.co blog post from the Supabase content_ideas queue - peek/claim via Supabase MCP, write in Iswar's voice, drop MDX under src/content/blog, run the mandatory SEO gate (Google + AI/GEO), validate with npm run build, open a draft PR, and update queue status. Use when the user asks to draft from content ideas, Auto Content queue, claim a topic, or run auto-content-draft.
 disable-model-invocation: true
 ---
 

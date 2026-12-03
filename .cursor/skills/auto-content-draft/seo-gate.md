@@ -16,7 +16,7 @@ Copy into the run todo list and mark each item:
 SEO gate:
 - [ ] Primary keyword in title, H1 (title), slug, and first ~100 words
 - [ ] Meta description unique, ~120-160 chars, includes primary phrase + benefit
-- [ ] SERP title length sane (post title ~50-60 chars; full `Title · Iswar.me` not absurdly long)
+- [ ] SERP title length sane (post title ~50-60 chars; full `Title · onemb.co` not absurdly long)
 - [ ] Answer-first opener (definition or direct answer in first screenful)
 - [ ] Question-shaped H2/H3 where natural; one clear H1 from layout title
 - [ ] Internal links to >=2 relevant existing posts/pages (descriptive anchors)

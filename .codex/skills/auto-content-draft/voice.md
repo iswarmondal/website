@@ -1,6 +1,6 @@
 # Iswar voice guide (blog)
 
-Author: **Iswar C. Mondal** (`iswar.me`). Full-stack builder; India context sometimes; cats / Pokemon / SvelteKit show up in bio - fine as light color, not forced gags.
+Author: **Iswar C. Mondal** (`onemb.co`). Full-stack builder; India context sometimes; cats / Pokemon / SvelteKit show up in bio - fine as light color, not forced gags.
 
 Canonical samples (read before drafting):
 

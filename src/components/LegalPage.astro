@@ -2,6 +2,7 @@
 import BaseHead from './BaseHead.astro';
 import Header from './Header.astro';
 import Footer from './Footer.astro';
+import { SITE_TITLE } from '../consts';
 
 interface Props {
 	 title: string;
@@ -20,7 +21,7 @@ const { title, description } = Astro.props;
 		<Header />
 		<main>
 			<article class="legal-page">
-				<p class="eyebrow">iswar.me</p>
+				<p class="eyebrow">{SITE_TITLE}</p>
 				<h1>{title}</h1>
 				<p class="legal-page__updated">Last updated: October 8, 2026</p>
 				<div class="legal-page__content">
