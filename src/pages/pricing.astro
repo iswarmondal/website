@@ -6,14 +6,14 @@ import Footer from '../components/Footer.astro';
 const plans = [
 	{
 		name: 'Starter Plan', price: 149,
-		description: 'The essentials to establish your digital presence and stay visible to customers.',
-		features: ['Website', 'Social Media Management', 'Mobile App'],
+		description: 'The essential software to establish your digital presence and automate repeatable customer touchpoints.',
+		features: ['Website Platform', 'Social Media Automation', 'Mobile App'],
 		href: '/checkout/starter-plan/', cta: 'Choose Starter',
 	},
 	{
 		name: 'Local Mafia Plan', price: 497,
-		description: 'The full local-growth system for businesses ready to turn attention into repeat customers.',
-		features: ['Website + AI', 'Social Media Management', 'Mobile App', 'Google Reviews Automation', 'Missed Call Text-Back', 'Old Customer Reactivation', 'Local SEO', 'Weekly Updates', 'Monthly Report + Call'],
+		description: 'A complete automation platform for businesses ready to turn attention into repeat customers.',
+		features: ['Website Platform + AI', 'Social Media Automation', 'Mobile App', 'Google Reviews Automation', 'Missed Call Text-Back', 'Customer Reactivation Automation', 'Local Presence Monitoring', 'Automated Weekly Insights', 'Monthly Performance Report'],
 		href: '/checkout/local-mafia-plan/', cta: 'Choose Local Mafia', featured: true,
 	},
 ];
@@ -54,8 +54,8 @@ const plans = [
 		<main>
 			<section class="pricing-hero">
 				<p class="eyebrow">Simple, transparent pricing</p>
-				<h1>Everything your local business needs to grow online.</h1>
-				<p>Choose the level of support that fits your business today. Both plans are billed monthly with no setup fee.</p>
+				<h1>Automation software for a stronger local presence.</h1>
+				<p>Choose the software plan that fits your business. Configure, approve, and monitor your workflows from one place. Both plans are billed monthly with no setup fee.</p>
 			</section>
 			<section class="plans" aria-label="Plans">
 				{plans.map((plan) => (
