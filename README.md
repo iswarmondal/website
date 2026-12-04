@@ -65,7 +65,9 @@ The shareable checkout pages are `/checkout/starter-plan/` and
 `/checkout/local-mafia-plan/`. They use Paddle's hosted checkout and do not
 store customer data in this site. The live catalog uses the Starter Plan at
 $149/month and the Local Mafia Plan at $497/month. The trial-only Paddle prices
-are intentionally not linked from the public site.
+are intentionally not linked from the public pricing page. Share them directly
+at `/checkout/starter-plan-trial/` and `/checkout/local-mafia-plan-trial/` when
+offering a two-week trial.
 
 For local sandbox testing, copy `.env.sandbox.example` to `.env` and replace
 each placeholder with the matching sandbox client token and price ID. For the
