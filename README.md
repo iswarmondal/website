@@ -61,10 +61,11 @@ All commands are run from the root of the project, from a terminal:
 
 ## Paddle checkout
 
-The shareable checkout page is `/checkout/core-plan/`. It uses Paddle's hosted
-checkout and does not store customer data in this site. The live catalog uses
-the Core plan at $297/month after a one-week free trial, plus a $299 one-time
-setup fee.
+The shareable checkout pages are `/checkout/starter-plan/` and
+`/checkout/local-mafia-plan/`. They use Paddle's hosted checkout and do not
+store customer data in this site. The live catalog uses the Starter Plan at
+$149/month and the Local Mafia Plan at $497/month. The trial-only Paddle prices
+are intentionally not linked from the public site.
 
 For local sandbox testing, copy `.env.sandbox.example` to `.env` and replace
 each placeholder with the matching sandbox client token and price ID. For the
